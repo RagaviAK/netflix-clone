@@ -1,16 +1,78 @@
-# React + Vite
+# Netflix Clone — React, Firebase, TMDB API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a Netflix-style web application built using React, Firebase Authentication, and TMDB API. It includes a Login page, Home page with dynamic movie sections, and a Player page for streaming selected content. The application focuses on clean UI, responsive layout, and real-time content fetching.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+### Login Page
+- Built with Firebase email/password authentication  
+- Input validation and error handling  
+- Redirects authenticated users to the Home page  
+- Prevents access to Home/Player pages without authentication  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Home Page
+- Netflix-inspired layout with hero banner and content rows  
+- Movie data fetched dynamically using the TMDB API  
+- Category-based sections such as Trending, Popular, and Top Rated  
+- Responsive design compatible with desktop, tablet, and mobile  
+- Navbar with profile dropdown and smooth scroll behavior  
 
-## Expanding the ESLint configuration
+### Player Page
+- Plays selected movie using TMDB-provided video sources (or custom player)  
+- Displays title and movie information  
+- Clean and minimal player layout  
+- Includes option to navigate back to the Home page  
+- Dynamic loading based on selected movie ID  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Movie Data Integration
+- TMDB API used for fetching:
+  - Movie details  
+  - Banners  
+  - Thumbnails  
+  - Categories and genres  
+- API responses mapped to UI sections for a real Netflix feel  
+
+### Authentication
+- Firebase Authentication for login and session management  
+- Protected routes using React Router  
+- Auto-redirect for logged-in and logged-out users  
+
+---
+
+## Tech Stack
+
+### Frontend
+- React.js  
+- React Router  
+- CSS  
+
+### Backend / Services
+- Firebase Authentication  
+- TMDB API  
+
+### Tools
+- Git & GitHub  
+- VS Code  
+
+---
+
+# Output
+
+## Home page
+
+<img width="1907" height="959" alt="Screenshot 2025-11-17 001204" src="https://github.com/user-attachments/assets/1d1349a9-8f56-4a6e-9488-316a8300711f" />
+<img width="1911" height="911" alt="Screenshot 2025-11-17 001224" src="https://github.com/user-attachments/assets/d8b2bd57-428c-4854-8fe2-a8f2eba3d335" />
+
+
+## Login page
+
+<img width="1919" height="909" alt="Screenshot 2025-11-17 001508" src="https://github.com/user-attachments/assets/ffb0d7f4-bb7d-4748-8ee0-fe5cdaa8a80d" />
+
+
+## player page
+<img width="1916" height="904" alt="Screenshot 2025-11-17 001543" src="https://github.com/user-attachments/assets/53b65a81-2cb6-4ced-8043-31847fbded92" />
+
+
+
